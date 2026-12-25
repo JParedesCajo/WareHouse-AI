@@ -1,0 +1,2 @@
+Lee AGENTS.md, README y docs. Confirma aprobación de fase anterior. Ejecuta únicamente F7: Implementa KPIs con fuentes, denominadores y filtros; diferencia distancia planificada y medida.
+No amplíes alcance ni actives AWS. Entrega diff, comandos, resultados reales, riesgos, criterios de aceptación y actualización de documentación. Detente para revisión.

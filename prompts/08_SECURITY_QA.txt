@@ -1,0 +1,2 @@
+Lee AGENTS.md, README y docs. Confirma aprobación de fase anterior. Ejecuta únicamente F8: Ejecuta pruebas de seguridad, integración, e2e, carga, backups y restauración; corrige fallos y reporta pendientes.
+No amplíes alcance ni actives AWS. Entrega diff, comandos, resultados reales, riesgos, criterios de aceptación y actualización de documentación. Detente para revisión.

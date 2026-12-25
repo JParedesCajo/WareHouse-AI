@@ -1,0 +1,2 @@
+Lee AGENTS.md, README y docs. Confirma aprobación de fase anterior. Ejecuta únicamente F2: Implementa Compose, migraciones, autenticación, roles y aislamiento tenant. Prueba dos empresas y accesos negativos.
+No amplíes alcance ni actives AWS. Entrega diff, comandos, resultados reales, riesgos, criterios de aceptación y actualización de documentación. Detente para revisión.

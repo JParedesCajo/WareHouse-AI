@@ -1,0 +1,2 @@
+Lee AGENTS.md, README y docs. Confirma aprobación de fase anterior. Ejecuta únicamente F3: Implementa editor 2D, catálogo e importaciones, con mapa versionado y validación. Prueba publicación y errores por fila.
+No amplíes alcance ni actives AWS. Entrega diff, comandos, resultados reales, riesgos, criterios de aceptación y actualización de documentación. Detente para revisión.

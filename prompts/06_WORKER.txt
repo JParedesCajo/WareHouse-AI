@@ -1,0 +1,2 @@
+Lee AGENTS.md, README y docs. Confirma aprobación de fase anterior. Ejecuta únicamente F6: Implementa PWA, confirmación SKU/ubicación/cantidad, incidencias y cola offline idempotente. Prueba conflictos.
+No amplíes alcance ni actives AWS. Entrega diff, comandos, resultados reales, riesgos, criterios de aceptación y actualización de documentación. Detente para revisión.

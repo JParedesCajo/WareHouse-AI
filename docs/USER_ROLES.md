@@ -1,0 +1,2 @@
+# Roles
+Administrador empresa: usuarios, mapas, permisos. Supervisor: importaciones, planificación, asignación, incidencias y cierre. Operario: solo tareas propias, confirmaciones y reporte de incidencias. Gerente: métricas agregadas. Auditor: lectura de historial. Administrador plataforma: gestión de tenants, sin acceso rutinario a datos operativos; acceso excepcional autorizado y auditado. Denegar por defecto. Probar matriz rol × acción × tenant.

@@ -1,0 +1,2 @@
+# Roadmap
+F0 auditoría (1 día); F1 contratos y arquitectura (1–2); F2 base/auth (2–3); F3 mapa y catálogo (3–4); F4 motor (2–3); F5 pedidos (2–3); F6 PWA (2–3); F7 métricas (2); F8 QA/seguridad (3–5); F9 demo (1–2). Estimación 3–5 semanas de MVP demostrable con IA, no compromiso. Cada fase requiere revisión. Piloto posterior de 30 días, una zona, 5 operarios y 100–300 SKU como hipótesis; ampliar solo tras evidencia.

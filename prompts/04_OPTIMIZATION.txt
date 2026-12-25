@@ -1,0 +1,2 @@
+Lee AGENTS.md, README y docs. Confirma aprobación de fase anterior. Ejecuta únicamente F4: Reutiliza solo código auditado y autorizado; implementa grafo, baseline, A*/Dijkstra y OR-Tools con timeout. Benchmark reproducible.
+No amplíes alcance ni actives AWS. Entrega diff, comandos, resultados reales, riesgos, criterios de aceptación y actualización de documentación. Detente para revisión.

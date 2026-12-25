@@ -1,0 +1,2 @@
+# Diseño
+Interfaz empresarial sobria: azul marino, superficies neutras, acentos de estado accesibles; contraste WCAG AA como objetivo. Supervisor: navegación Almacenes, Productos, Pedidos, Tareas, Incidencias, Analytics. Editor 2D con zoom, pan, rejilla métrica, validación y publicación. Operario: pantalla móvil con siguiente ubicación, SKU, cantidad, progreso, escaneo y alternativa manual; botones grandes, confirmación de error, estado offline visible. No usar color como único indicador. Dashboard diferencia datos medidos y estimados. Probar dispositivos reales y teclado.

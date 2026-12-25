@@ -1,0 +1,2 @@
+# Modelo comercial
+B2B: diagnóstico, implementación e integración más suscripción o licencia on-premise con soporte. Hipótesis inicial S/2.000 implementación y S/349/mes; no precio validado para grandes almacenes. Cotizar según sedes, usuarios, volumen, SLA y conectores. Cloud inicial S/0; no incluye tiempo, energía, hardware, impuestos ni soporte. Ejemplo hipotético: 40 operarios × 0,5 h × 26 días × S/12 = S/6.240 de capacidad laboral equivalente, no ahorro monetario garantizado. Validar con piloto y medir antes/después. No prometer reducción porcentual sin datos.
